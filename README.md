@@ -76,6 +76,10 @@ python -m venv .venv
 
 重新训练或跑 `rl:` 开头的策略还要装 PyTorch。
 
+## 许可证
+
+代码和自己练的权重用 [MIT 许可证](LICENSE)。HyperDou 的权重是它作者的 MIT 许可证，游戏素材不在其中，见下。
+
 ## 来源
 
 - 环带斗牌的出牌模型：[HyperDou](https://github.com/ysyms/HyperDou)，作者 ysyms，MIT 许可证，原文在 [wb/assets/HYPERDOU.md](wb/assets/HYPERDOU.md)。
