@@ -1,0 +1,1 @@
+Get-CimInstance Win32_Process | ? { $_.Name -eq "python.exe" -and $_.CommandLine -match "scripts\\(assist|ddz)\.py" } | % { Stop-Process -Id $_.ProcessId -Force -ErrorAction SilentlyContinue; "停了 $($_.ProcessId)" }

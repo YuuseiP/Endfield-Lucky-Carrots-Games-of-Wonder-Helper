@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+runs/
+.pytest_cache/
+.env
+settings.local.json
+.agentdocs.git/
+captures/
+native/build/
